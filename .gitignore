@@ -6,7 +6,7 @@ __pycache__/
 venv/
 
 # 生成物
-wb-usage-dashboard.html
+wb-usage-dashboard*.html
 *.zip
 
 # 编辑器 / 系统
